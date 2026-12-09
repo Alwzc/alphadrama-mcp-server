@@ -1,5 +1,7 @@
 # AlphaDrama MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/alwzc/alphadrama-mcp-server)
+
 Let AI agents create AI product videos and audit ad copy — through AlphaDrama's hosted MCP server. No local install, no model weights: the server runs on AlphaDrama's cloud and speaks MCP over streamable HTTP.
 
 - **Server:** `alphadrama-video-studio` v1.0.1
